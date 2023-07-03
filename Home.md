@@ -67,10 +67,16 @@
 </ul></p>
 
   <h2 id="solution-architecture">4. Solution Architecture & Data Flow</h2>
-  <p align="center"> <img src = "docs/images/dataflow.png" alt="Data Flow"></p>
+  <p align="center"> <img src="docs/images/dataflow.png" alt="Data Flow"></p>
 
   <h2 id="ui-designs">5. UI Designs</h2>
-  <p align="center"> <img src = "docs/images/Home.png" width="250"> <img src = "docs/images/Login.png" width="250"> <img src = "docs/images/Patient Page.png" width="250"> <img src = "docs/images/Doctor.png" width="250"> <img src = "docs/images/Report.png" width="250"> <img src = "docs/images/Prescription Details.png" width="250"> <img src = "docs/images/Patient Details.png" width="250"></p>
+  <p align="center">
+    <img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/0e00a42b-923f-48b9-ac14-0a170e1eb202" alt="Doctor" style="display: inline-block; width: 200px; height: auto; margin-right: 10px;">
+    <img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/04959a6e-46e8-4810-945b-10c9293d8e67" alt="Patient Details" style="display: inline-block; width: 200px; height: auto; margin-right: 10px;">
+    <img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/9db906dd-4225-4a92-b2bb-54a198578deb" alt="Login" style="display: inline-block; width: 200px; height: auto; margin-right: 10px;">
+    <img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/a5daf5f6-d656-44a8-a3fc-ba3052ecf9f8" alt="Home" style="display: inline-block; width: 200px; height: auto;">
+  </p>
+
 
 <h2 id="technology-stack">6. Technology Stack</h2>
 <p>The mobile app has been developed using the following technologies:
@@ -95,6 +101,3 @@
 <li>E/19/006 ABREW S.T.D. MISS</li>
 </body>
 </html>
-
-
-
