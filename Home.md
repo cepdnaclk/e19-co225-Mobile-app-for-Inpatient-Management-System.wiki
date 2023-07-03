@@ -6,9 +6,11 @@
 <ul>
 <li><a href="#problem-overview">1. Overview</a></li>
 <li><a href="#our-solution">2. Our Solution</a></li>
-<li><a href="#solution-architecture">3. Solution Architecture</a></li>
-<li><a href="#software-designs">4. UI Designs</a></li>
-<li><a href="#team-members">5. Team Members</a></li>
+<li><a href="#features">3. Features & Functionalities</a></li>
+<li><a href="#solution-architecture">4. Solution Architecture</a></li>
+<li><a href="#ui-designs">5. UI Designs</a></li>
+<li><a href="#technology-stack">6. Technology Stack</a></li>
+<li><a href="#team-members">7. Team Members</a></li>
 </ul>
 </head>
 <body>
@@ -43,14 +45,43 @@
   <h2 id="our-solution">2. Our Solution</h2>
   <p>InCarePro, the solution for Inpatient Hospital Management System is an Android-based mobile app designed to automate and streamline the management of inpatient operations in a hospital or healthcare facility. It provides a comprehensive set of features to effectively manage patient admissions, bed allocations, medical records, prescription records and more.</p>
 
-  <h2 id="solution-architecture">3. Solution Architecture & Data Flow</h2>
+<h2 id="features">3. Features & Functionalities </h2>
+<p>InCarePro, the Inpatient Hospital Management System mobile App offers the following key features:
+<ul>
+<li>Secure login and user authentication </li>
+<p><i>The app provides a secure login system that ensures only authorized users can access the system, protecting patient information and maintaining data confidentiality.</i></p>
+<li>Patient admission management </li>
+<p><i>his feature enables healthcare professionals to efficiently manage the process of admitting patients to the hospital, including capturing patient details, medical history, and relevant documentation.</i></p>
+<li>Bed allocation and tracking </li>
+<p><i>The app allows users to allocate and track the availability and status of beds within the hospital, ensuring efficient bed management and optimizing patient placement.</i></p>
+<li>Physician and nurse scheduling </li>
+<p><i>The app facilitates scheduling and management of physician and nurse shifts, ensuring adequate staffing and smooth workflow within the hospital.</i></p>
+<li>Prescription and medication management </li>
+<p><i>This feature allows healthcare professionals to create and manage patient prescriptions, including dosage instructions, medication history, and automatic alerts for potential drug interactions.</i></p>
+<li>Laboratory and diagnostic test management </li>
+<p><i> Users can track, and manage laboratory tests and diagnostic procedures for patients. Test results can be viewed and recorded within the app.</i></p>
+<li>Real-time notifications and alerts </li>
+<p><i>Users receive real-time notifications and alerts regarding prescriptions and medications to remind them to take their medicine on time.</i></p>
+<li>User-friendly interface optimized for mobile devices </li>
+<p><i>The app provides a user-friendly interface designed specifically for mobile devices, allowing for easy navigation and efficient use of the system features on smaller screens.</i></p>
+</ul></p>
+
+  <h2 id="solution-architecture">4. Solution Architecture & Data Flow</h2>
   <p align="center"> <img src = "docs/images/dataflow.png" alt="Data Flow"></p>
 
-  <h2 id="ui-designs">4. UI Designs</h2>
+  <h2 id="ui-designs">5. UI Designs</h2>
   <p align="center"> <img src = "docs/images/Home.png" width="250"> <img src = "docs/images/Login.png" width="250"> <img src = "docs/images/Patient Page.png" width="250"> <img src = "docs/images/Doctor.png" width="250"> <img src = "docs/images/Report.png" width="250"> <img src = "docs/images/Prescription Details.png" width="250"> <img src = "docs/images/Patient Details.png" width="250"></p>
 
+<h2 id="technology-stack">6. Technology Stack</h2>
+<p>The mobile app has been developed using the following technologies:
+<ul>
+<li>Programming Language: Java </li>
+<li>Development Environment: Android Studio </li>
+<li>User Interface: XML, Adobe XD </li>
+<li>Database: Firebase </li>
+</ul></p>
 
-<h2 id="team-members">Team Members</h2>
+<h2 id="team-members">7. Team Members</h2>
 <h4>Group 04</h4>
 <li>E/19/034 BAMBARAGAMA H.M.K.D. MR</li>
 <li>E/19/226 MADHUSHANKA K.G.M. MR</li>
