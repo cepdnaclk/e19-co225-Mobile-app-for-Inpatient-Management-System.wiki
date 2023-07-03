@@ -44,10 +44,11 @@
   <p>InCarePro, the solution for Inpatient Hospital Management System is an Android-based mobile app designed to automate and streamline the management of inpatient operations in a hospital or healthcare facility. It provides a comprehensive set of features to effectively manage patient admissions, bed allocations, medical records, prescription records and more.</p>
 
   <h2 id="solution-architecture">3. Solution Architecture & Data Flow</h2>
-  <p><img src="docs/images/dataflow.png" width="250" alt="Data_Flow"></p>
+  <p align="center"> <img src = "docs/images/dataflow.png" alt="Data Flow"></p>
 
   <h2 id="ui-designs">4. UI Designs</h2>
-  <p></p>
+  <p align="center"> <img src = "docs/images/Home.png" width="250"> <img src = "docs/images/Login.png" width="250"> <img src = "docs/images/Patient Page.png" width="250"> <img src = "docs/images/Doctor.png" width="250"> <img src = "docs/images/Report.png" width="250"> <img src = "docs/images/Prescription Details.png" width="250"> <img src = "docs/images/Patient Details.png" width="250"></p>
+
 
 <h2 id="team-members">Team Members</h2>
 <h4>Group 04</h4>
