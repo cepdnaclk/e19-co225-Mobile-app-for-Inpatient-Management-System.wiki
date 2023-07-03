@@ -67,27 +67,40 @@
 </ul></p>
 
   <h2 id="solution-architecture">4. Solution Architecture & Data Flow</h2>
-  <p align="center"> <img src="docs/images/dataflow.png" alt="Data Flow"></p>
+  <p align="center">
+<img src=https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/2547fa48-5be9-4b57-a4e4-894d53956a8f>
+ </p>
 
   <h2 id="ui-designs">5. UI Designs</h2>
-  <h3>Home UI</h3>
+  <h3>Login UI</h3>
 <p align="center">
 <img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/9db906dd-4225-4a92-b2bb-54a198578deb" alt="HOME" style="display: inline-block; width: 20px; height: 20px; margin-right: 10px;">
-  
-  </p>
-  
-  
-  <h3>Doctor UI</h3>
-<p align="center">
-    <img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/0e00a42b-923f-48b9-ac14-0a170e1eb202" alt="DOC" style="display: inline-block; width: 200px; height: auto; margin-right: 10px;">
   </p>
 
-  
+<h3>Patient Page UI</h3>
+<p align="center">
+<img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/c2acd7ca-be74-4ed5-850a-27074e337c59" alt="Patient page" style="display: inline-block; width: 20px; height: 20px; margin-right: 10px;">
+  </p>
+
   <h3>Patient Details UI</h3>
   <p align="center">
 <p align="center">
     <img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/04959a6e-46e8-4810-945b-10c9293d8e67" alt="DETAIL_Pr" style="display: inline-block; width: 200px; height: auto; margin-right: 10px;">
-    
+  </p>
+
+<h3>Prescription Details</h3>
+<p align="center">
+<img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/ec00bf5d-0594-4231-bc8d-d005adc21b04" alt="Prescription" style="display: inline-block; width: 20px; height: 20px; margin-right: 10px;">
+  </p>
+
+<h3>Reports UI</h3>
+<p align="center">
+<img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/ec24af82-bac2-4c3c-9525-5259b399e185" alt="reports" style="display: inline-block; width: 20px; height: 20px; margin-right: 10px;">
+  </p>
+
+<h3>Doctor UI</h3>
+<p align="center">
+<img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/0e00a42b-923f-48b9-ac14-0a170e1eb202" alt="DOC" style="display: inline-block; width: 200px; height: auto; margin-right: 10px;">
   </p>
   
   <h3>Logo Of the App</h3>
