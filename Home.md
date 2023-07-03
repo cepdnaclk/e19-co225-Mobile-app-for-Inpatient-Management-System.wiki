@@ -70,11 +70,29 @@
   <p align="center"> <img src="docs/images/dataflow.png" alt="Data Flow"></p>
 
   <h2 id="ui-designs">5. UI Designs</h2>
+  <h3>Home UI</h3>
+<p align="center">
+<img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/9db906dd-4225-4a92-b2bb-54a198578deb" alt="HOME" style="display: inline-block; width: 20px; height: 20px; margin-right: 10px;">
+  
+  </p>
+  
+  
+  <h3>Doctor UI</h3>
+<p align="center">
+    <img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/0e00a42b-923f-48b9-ac14-0a170e1eb202" alt="DOC" style="display: inline-block; width: 200px; height: auto; margin-right: 10px;">
+  </p>
+
+  
+  <h3>Patient Details UI</h3>
   <p align="center">
-    <img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/0e00a42b-923f-48b9-ac14-0a170e1eb202" alt="Doctor" style="display: inline-block; width: 200px; height: auto; margin-right: 10px;">
-    <img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/04959a6e-46e8-4810-945b-10c9293d8e67" alt="Patient Details" style="display: inline-block; width: 200px; height: auto; margin-right: 10px;">
-    <img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/9db906dd-4225-4a92-b2bb-54a198578deb" alt="Login" style="display: inline-block; width: 200px; height: auto; margin-right: 10px;">
-    <img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/a5daf5f6-d656-44a8-a3fc-ba3052ecf9f8" alt="Home" style="display: inline-block; width: 200px; height: auto;">
+<p align="center">
+    <img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/04959a6e-46e8-4810-945b-10c9293d8e67" alt="DETAIL_Pr" style="display: inline-block; width: 200px; height: auto; margin-right: 10px;">
+    
+  </p>
+  
+  <h3>Logo Of the App</h3>
+  <p align="center">
+    <img src="https://github.com/PubudU99/e19-CO225_Project-idea-for-mobile-app/assets/115542224/a5daf5f6-d656-44a8-a3fc-ba3052ecf9f8" alt="LOGO" style="display: inline-block; width: 200px; height: auto;">
   </p>
 
 
