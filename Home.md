@@ -1,7 +1,55 @@
-# e19-2yp-idea-for-mobile-app
-<h1>InCarePro - Solution for the Inpatient Hospital Management System</h1>
+<html>
+<head>
+<h1><i>InCarePro</i> - Solution for the Inpatient Hospital Management System</h1>
 
-<h2>Team Members</h2>
+<h2>Table of Contents</h2>
+<ul>
+<li><a href="#problem-overview">1. Overview</a></li>
+<li><a href="#our-solution">2. Our Solution</a></li>
+<li><a href="#solution-architecture">3. Solution Architecture</a></li>
+<li><a href="#software-designs">4. UI Designs</a></li>
+<li><a href="#team-members">5. Team Members</a></li>
+</ul>
+</head>
+<body>
+ 
+  <h2 id="problem-overview">1. Overview</h2>
+  <p>An inpatient hospital management system is crucial in modern healthcare settings due to its numerous benefits and advantages. Firstly, such a system enables efficient and streamlined management of patient records, including medical histories, test results, and treatment plans. This digital organization reduces the risk of misplaced or lost records, ensuring accurate and timely access to crucial patient information for healthcare providers. Additionally, an inpatient hospital management system optimizes administrative tasks such as appointment scheduling, user handling, and inventory management, enhancing operational efficiency and reducing human errors. It also facilitates seamless communication among healthcare professionals, allowing for better coordination and collaboration in patient care. Ultimately, this system improves the overall quality of healthcare service, enhances patient safety, and contributes to a more effective and patient-centric healthcare environment.
+  <h3>Main Problems Found After Research </h3>
+  <ol>
+    <li>
+      <h4>Manual record-keeping and potential loss of patient information.</h4>
+    </li>
+    <li>
+      <h4>Wastage of time and physical resources</h4>
+      <ul>
+        <li>Difficult to manage appointments of patients</li>
+        <li>Current admission process is way longer and not efficient</li>
+        <li>Duplicate of data</li>
+      </ul>
+    </li>
+    <li>
+     <h4>Lack of coordination and communication among departments.</h4>
+    </li>
+    <li>
+     <h4>Challenges in monitoring bed occupancy and patient flow.</h4>
+    </li>
+    <li>
+      <h4>Insufficient security measures for patient information.</h4>
+    </li>
+  </ol>
+  </p>
+
+  <h2 id="our-solution">2. Our Solution</h2>
+  <p>InCarePro, the solution for Inpatient Hospital Management System is an Android-based mobile app designed to automate and streamline the management of inpatient operations in a hospital or healthcare facility. It provides a comprehensive set of features to effectively manage patient admissions, bed allocations, medical records, prescription records and more.</p>
+
+  <h2 id="solution-architecture">3. Solution Architecture & Data Flow</h2>
+  <p><img src="docs/images/dataflow.png" width="250" alt="Data_Flow"></p>
+
+  <h2 id="ui-designs">4. UI Designs</h2>
+  <p></p>
+
+<h2 id="team-members">Team Members</h2>
 <h4>Group 04</h4>
 <li>E/19/034 BAMBARAGAMA H.M.K.D. MR</li>
 <li>E/19/226 MADHUSHANKA K.G.M. MR</li>
@@ -13,56 +61,6 @@
 <li>E/19/167 JAYAWARDENA H.D.N.S. MISS</li>
 <li>E/19/028 ATUGEDARA A.N.I. MISS</li>
 <li>E/19/006 ABREW S.T.D. MISS</li>
-
-
-<head>
-
-</head>
-<body>
-  
-  <h1>Table of Contents</h1>
-  <ul>
-    <li><a href="#problem-overview">1. Problem Overview</a></li>
-    <li><a href="#our-solution">2. Our Solution</a></li>
-    <li><a href="#solution-architecture">3. Solution Architecture</a></li>
-    <li><a href="#software-designs">4. Software Designs</a></li>
-  </ul>
-
-  <h2 id="problem-overview">1. Problem Overview</h2>
-  <p>When we Ask from patients,Doctors,Staff,non staff members of the hospital, They always says that the Hospital need a Patient management system for a hospital,When we attend to a hospital we also get the need of a Patient management system because the current system has many problems regarding patient management.After a quick research of a hospital management, we came up to some problems of the Patient management system.
-  <h3>Main Problems Found After Research </h3>
-  <ol>
-    <li>
-      <h5>Hard to keep track of patients and staff records, misplacements</h5>
-    </li>
-    <li>
-      <h5>Wastage of time and physical resources</h5>
-      <ul>
-        <li>Difficult to manage appointments of patients</li>
-        <li>Current admission process is way longer not efficient</li>
-        <li>Duplicate of data</li>
-      </ul>
-    </li>
-    <li>
-     <h5>Poor communication</h5>
-    </li>
-    <li>
-      <h5>Inefficient billing</h5>
-    </li>
-    <li>
-      <h5>Weakness in privacy and security</h5>
-    </li>
-  </ol>
-  </p>
-
-  <h2 id="our-solution">2. Our Solution</h2>
-  <p>After discussing with our team members we come up with a plan to design a Android app for all the members in hospital as a solution for the above all problems.</p>
-
-  <h2 id="solution-architecture">3. Solution Architecture</h2>
-  <p><img src="Project_Images/Capture.PNG" alt="Solution_Archi"></p>
-
-  <h2 id="software-designs">4. Software Designs</h2>
-  <p></p>
 </body>
 </html>
 
